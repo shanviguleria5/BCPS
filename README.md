@@ -14,3 +14,4 @@
 Open ODT in LibreOffice Writer, ODS in Calc and ODP in Impress. In the slideshow, click to reveal examples on slide 2 and answers on slide 7; slide 6 includes audio.
 
 Practice names and records are fictional. Lab 3 records a current verification run dated 10 October 2026, with identifying network details omitted. Labs 13 onward are not included. Algorithms and pseudocode are retained because the supplied lab plan explicitly lists them for labs 11–12.
+
